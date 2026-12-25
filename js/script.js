@@ -30,9 +30,7 @@ if (startButton) {
 // 4. Demo enquiry form (Contact page)
 const form = document.querySelector('.form');
 if (form) {
-  const status = document.createElement('p');
-  status.setAttribute('role', 'status');
-  form.appendChild(status);
+const status = document.getElementById('form-msg');
 
   form.addEventListener('submit', (event) => {
     event.preventDefault(); // stop the page from reloading
